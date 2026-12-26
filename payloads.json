@@ -1,0 +1,18 @@
+{
+  "name": "OpenLeonidaMenu (Community-Quelle)",
+  "payloads": [
+    {
+      "id": "openleonidamenu",
+      "name": "OpenLeonidaMenu",
+      "filename": "OpenLeonidaMenu-v0.4.0-fw14xx-f00feae.elf",
+      "url": "https://github.com/nyck511/OpenLeonidaMenu/releases/download/v0.4.0-fw14xx-preview.1/OpenLeonidaMenu-v0.4.0-fw14xx-f00feae.elf",
+      "description": "OpenLeonidaMenu für GTA VI Story-Modus. Firmware 14.42 in dieser Preview ungetestet. Spielstand vorher sichern.",
+      "version": "v0.4.0-fw14xx-preview.1",
+      "last_update": "2026-12-26",
+      "category": "Game Mods",
+      "checksum": "b8ee0e1d6b29817ff77e9c4d39196a6611c05fa064be1e56d8e9fcbad371f2be",
+      "author": "nyck511 / OpenLeonida contributors",
+      "source": "https://github.com/nyck511/OpenLeonidaMenu"
+    }
+  ]
+}
